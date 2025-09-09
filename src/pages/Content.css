@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+
+.separator{
+    height: 2px;
+    background-color: #333;
+    margin: 2em 0;
+}
+
+.fuori-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1em 0;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.main {
+  font-family: 'Cinzel', serif;
+}
+
+.main h2 {
+    margin-top: 2em;
+    font-size: 2.5em;
+  text-align: left;
+}

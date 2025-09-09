@@ -1,0 +1,21 @@
+body, #root {
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  width: 100%;
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+  position: relative;
+  font-size: 1em;
+  margin: 0;
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
+}
+.footer p {
+  margin: 0;
+}
