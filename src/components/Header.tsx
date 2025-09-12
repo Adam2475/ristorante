@@ -36,7 +36,9 @@ const Header: React.FC = () => {
     <header className="header">
       <div className="header-content">
         <h1>
-          <Link to="/" className="logo-link">Ristorante</Link>
+          <Link to="/" className="logo-link">
+            <img src="logo.png" alt="Ristorante Logo" />
+          </Link>
         </h1>
         <nav ref={menuRef} className={`nav ${menuOpen ? 'open' : ''}`}>
           <ul>
@@ -47,7 +49,7 @@ const Header: React.FC = () => {
                 onMouseLeave={() => setHovered(null)}
               >
                 {hovered === option.key && <span className="arrow">&#9654;</span>}
-                <Link to={option.href}>{option.label}</Link>
+                <Link to={option.href} onClick={() => setMenuOpen(false)}>{option.label}</Link>
               </li>
             ))}
           </ul>

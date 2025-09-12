@@ -28,7 +28,7 @@ function App() {
         </div>
       )}
       <Header />
-      <main style={{ marginTop: '100px', marginBottom: '70px' }}>
+      <main>
         <Routes>
           <Route path="/" element={<Content />} />
           <Route path="/menu" element={<Menu />} />

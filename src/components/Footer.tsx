@@ -3,7 +3,7 @@ import './Footer.css';
 
 const Footer: React.FC = () => (
   <footer className="footer">
-    <p>&copy; 2025 Ristorante. All rights reserved.</p>
+    <p>&copy; 2025 The Banyan. All rights reserved. made by Adapassa</p>
   </footer>
 );
 
