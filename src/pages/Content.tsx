@@ -3,7 +3,13 @@ import './Content.css';
 
 const Content: React.FC = () => (
   <main className="main">
-        {/* <img src="/test1.jpeg" alt="Fuori" className="fuori-img" /> */}
+    <div className="hero-section">
+      <img src="image.jpg" alt="Fuori" className="fuori-img" />
+      <div className="hero-text">
+        <h1>The Banyan</h1>
+        <p>Autentica esperienza indiana a Firenze.</p>
+      </div>
+    </div>
     <h2>Il Luogo</h2>
     <div className='separator'></div>
     <p>A un passo da Bergamo - dieci minuti di macchina - 
